@@ -13,13 +13,14 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f4ea3'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-size='30' font-weight='700' fill='white' text-anchor='middle'%3EMT%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;
---bg:light-dark(#ffffff,#0d1422);--tint:light-dark(#f2f5fa,#131c2d);--card:light-dark(#ffffff,#172235);
---ink:light-dark(#0f1b2d,#e8eef7);--soft:light-dark(#4b5668,#a5b1c4);--line:light-dark(#dde4ee,#26334a);
---claret:light-dark(#1f4ea3,#7fa8ff);--teal:light-dark(#0a8fb0,#4cc6e0);--navy:#0f1b2d;
---b0:light-dark(#e7eef8,#1b2840);--b1:light-dark(#bcd0ec,#22406e);--b2:light-dark(#86abdc,#2f5d9e);--b3:light-dark(#4f80c6,#4a80c8);--b4:light-dark(#2457a6,#78a7e6);--b5:light-dark(#0c2c66,#b8d2f8)}
+:root{color-scheme:light;
+--bg:#f8f9fb;--tint:#eef2f7;--card:#ffffff;
+--ink:#111c2e;--soft:#4a5568;--line:#e2e7ef;
+--claret:#1f4ea3;--teal:#0a8fb0;--navy:#0f1b2d;
+--b0:#e8eef8;--b1:#bcd0ec;--b2:#86abdc;--b3:#4f80c6;--b4:#2457a6;--b5:#0c2c66;
+--serif:"Source Serif 4",Georgia,serif}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px;scroll-behavior:smooth}
@@ -27,7 +28,8 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
 a{color:var(--claret)}
 h1,h2,h3{font-weight:800;line-height:1.1;margin:0;letter-spacing:-.01em}
-h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:24px}
+h1,h2{font-family:var(--serif);font-weight:700;letter-spacing:-.015em}
+h2{font-size:clamp(28px,3.2vw,38px);margin-bottom:24px}
 h3{font-size:19px;line-height:1.3}
 p{margin:0 0 12px;max-width:62ch}
 .band{padding-block:clamp(44px,6vw,88px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
@@ -73,14 +75,31 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(-
 .ent .when{font-size:14px;color:var(--soft);font-weight:600;white-space:nowrap}
 .ent.co{grid-template-columns:96px minmax(0,1fr) auto;column-gap:16px}
 .ent .lg{grid-row:1/span 3;width:96px;height:48px;border-radius:10px;background:#fff;border:1px solid var(--line);padding:9px 10px;display:grid;place-items:center;overflow:hidden}
-.ent .lg img{max-width:100%;max-height:100%;object-fit:contain;display:block}
+.ent .lg img{width:100%;height:100%;object-fit:contain;display:block}
 .ent .lg.fill{padding:6px 8px;background:#cd0223;border-color:#cd0223}
 .ent>span:not([class]){grid-column:1/-1}
 .ent .at{grid-column:1/-1;font-size:15px;color:var(--soft)}
 .ent .what{grid-column:1/-1;}
 .ent.co .at,.ent.co .what{grid-column:2/-1;}
+.ent.co>span:not([class]){grid-column:2/-1}
 .ent .what{font-size:15px;margin-top:6px}
 .badge{display:inline-block;font-size:12.5px;font-weight:700;padding:2px 10px;border-radius:12px;background:var(--b0);color:var(--claret);margin-top:8px}
+/* experience + education */
+.cv{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.6fr);gap:clamp(20px,4vw,64px)}
+.cv+.cv{margin-top:clamp(48px,6vw,80px)}
+.cv-h h2{margin-bottom:10px}
+.cv-h p{font-size:15px;color:var(--soft);max-width:26ch}
+.cv-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.cvr{display:grid;grid-template-columns:112px minmax(0,1fr);gap:24px;padding:24px 0;border-bottom:1px solid var(--line);align-items:start}
+.cvr .lg{width:112px;height:56px;border-radius:12px;background:#fff;border:1px solid var(--line);box-shadow:0 1px 2px rgba(17,28,46,.04);padding:10px 14px;display:flex;align-items:center;justify-content:center}
+.cvr .lg img{max-width:100%;max-height:100%;width:auto;height:auto;display:block}
+.rt{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:2px 16px}
+.cvr h3{font-size:18px;line-height:1.3;font-weight:700}
+.cvr .when{font-size:14px;font-weight:600;color:var(--soft);font-variant-numeric:tabular-nums;white-space:nowrap}
+.cvr .org{font-size:15px;font-weight:600;color:#3a4658;margin-top:2px}
+.cvr .what{font-size:15.5px;line-height:1.6;color:var(--ink);margin:8px 0 0;max-width:62ch}
+.cvr .badge{margin-top:10px}
+@media(max-width:760px){.cv{grid-template-columns:minmax(0,1fr);gap:8px}.cvr{grid-template-columns:84px minmax(0,1fr);gap:16px}.cvr .lg{width:84px;height:44px;padding:7px 9px;border-radius:10px}}
 /* skills */
 .sk{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:20px}
 .tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
@@ -215,18 +234,24 @@ label{font-weight:700;font-size:14px}
  <figure style="margin:0"><svg id="journey" viewBox="0 0 760 400" role="img" aria-label="Map of Mokhinur's path: Almaty, then Penang, then Boston"></svg></figure>
 </div></section>
 
-<section class="band" id="background"><div class="wrap two">
- <div><h2>Education</h2><div class="list">
-  <div class="ent"><h3>M.S. in Business Analytics</h3><span class="when">2026</span><span class="at">Boston University, Questrom School of Business</span><span><span class="badge">Bolashak Scholar · top 11%</span></span></div>
-  <div class="ent"><h3>B.S. in Finance</h3><span class="when">2025</span><span class="at">Kazakh-British Technical University, Almaty</span><span><span class="badge">Top-10 graduate · class of 2025</span></span></div>
-  <div class="ent"><h3>Exchange semester, Finance and Management</h3><span class="when">2024</span><span class="at">Universiti Sains Malaysia, Penang</span><span><span class="badge">Merit-based grant · top 0.1%: 1 of 4 chosen from 5,300+ undergraduates</span></span></div>
- </div></div>
- <div><h2>Experience</h2><div class="list">
-  <div class="ent co"><span class="lg"><img src="logo-gitlab.svg" alt="GitLab logo" width="111" height="24"></span><h3>Analytics Intern</h3><span class="when">2026</span><span class="at">GitLab</span><span class="what">Built a scoring model that prioritized 1,027 data sources for migration, and an AI workflow that automates the move.</span></div>
-  <div class="ent co"><span class="lg"><img src="logo-kpmg.png" alt="KPMG logo" width="80" height="34"></span><h3>Audit Associate</h3><span class="when">2024 – 2025</span><span class="at">KPMG Kazakhstan</span><span class="what">Audited 4+ companies in nine months against international reporting standards (IFRS).</span></div>
-  <div class="ent co"><span class="lg"><img src="logo-kpmg.png" alt="KPMG logo" width="80" height="34"></span><h3>Corporate Tax Intern (part-time)</h3><span class="when">2024 – 2025</span><span class="at">KPMG Kazakhstan</span><span class="what">Reviewed tax compliance for Kazakhstan's national railway company.</span></div>
-  <div class="ent co"><span class="lg"><img src="logo-choco.png" alt="Choco logo" width="76" height="35" style="transform:translateY(-12%)"></span><h3>Consulting Intern</h3><span class="when">2024</span><span class="at">CHOCO</span><span class="what">Analyzed 500+ customer surveys; management adopted the resulting growth plan.</span></div>
- </div></div>
+<section class="band" id="background"><div class="wrap">
+ <div class="cv">
+  <div class="cv-h"><h2>Experience</h2><p>Audit, tax and analytics, in Kazakhstan and the US.</p></div>
+  <ol class="cv-list">
+   <li class="cvr"><span class="lg"><img src="logo-gitlab.svg" alt="GitLab logo" width="111" height="24"></span><div><div class="rt"><h3>Analytics Intern</h3><span class="when">2026</span></div><div class="org">GitLab</div><p class="what">Built a scoring model that prioritized 1,027 data sources for migration, and an AI workflow that automates the move.</p></div></li>
+   <li class="cvr"><span class="lg"><img src="logo-kpmg.png" alt="KPMG logo" width="80" height="34"></span><div><div class="rt"><h3>Audit Associate</h3><span class="when">2024 – 2025</span></div><div class="org">KPMG Kazakhstan</div><p class="what">Audited 4+ companies in nine months against international reporting standards (IFRS).</p></div></li>
+   <li class="cvr"><span class="lg"><img src="logo-kpmg.png" alt="KPMG logo" width="80" height="34"></span><div><div class="rt"><h3>Corporate Tax Intern (part-time)</h3><span class="when">2024 – 2025</span></div><div class="org">KPMG Kazakhstan</div><p class="what">Reviewed tax compliance for Kazakhstan's national railway company.</p></div></li>
+   <li class="cvr"><span class="lg"><img src="logo-choco.png" alt="Choco logo" width="76" height="35"></span><div><div class="rt"><h3>Consulting Intern</h3><span class="when">2024</span></div><div class="org">CHOCO</div><p class="what">Analyzed 500+ customer surveys; management adopted the resulting growth plan.</p></div></li>
+  </ol>
+ </div>
+ <div class="cv">
+  <div class="cv-h"><h2>Education</h2><p>From finance to business analytics, on merit-based scholarships.</p></div>
+  <ol class="cv-list">
+   <li class="cvr"><span class="lg"><img src="logo-bu.png" alt="Boston University logo" width="200" height="90"></span><div><div class="rt"><h3>M.S. in Business Analytics</h3><span class="when">2026</span></div><div class="org">Boston University, Questrom School of Business</div><span class="badge">Bolashak Scholar · top 11%</span></div></li>
+   <li class="cvr"><span class="lg"><img src="logo-kbtu.png" alt="Kazakh-British Technical University logo" width="79" height="56"></span><div><div class="rt"><h3>B.S. in Finance</h3><span class="when">2025</span></div><div class="org">Kazakh-British Technical University, Almaty</div><span class="badge">Top-10 graduate · class of 2025</span></div></li>
+   <li class="cvr"><span class="lg"><img src="logo-usm.png" alt="Universiti Sains Malaysia logo" width="165" height="74"></span><div><div class="rt"><h3>Exchange semester, Finance and Management</h3><span class="when">2024</span></div><div class="org">Universiti Sains Malaysia, Penang</div><span class="badge">Merit-based grant · top 0.1%: 1 of 4 chosen from 5,300+ undergraduates</span></div></li>
+  </ol>
+ </div>
 </div></section>
 
 <section class="band tint" id="skills"><div class="wrap">
