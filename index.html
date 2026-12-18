@@ -271,7 +271,7 @@ label{font-weight:700;font-size:14px}
 <section class="band contact" id="contact"><div class="wrap">
  <h2 style="margin-bottom:12px">Let's talk</h2>
  <p class="soft" style="font-size:18px">I'm open to analyst roles in development, public policy and finance. If my work fits your team, I'd be glad to hear from you.</p>
- <div class="btns" style="margin-top:22px"><a class="btn pri" href="mailto:mokhinur@bu.edu">mokhinur@bu.edu</a><a class="btn" href="#p-resume">Resume</a><a class="btn" href="https://github.com/mokhinur-eng" target="_blank" rel="noopener">GitHub</a></div>
+ <div class="btns" style="margin-top:22px"><a class="btn pri" href="mailto:talibzhanovama@gmail.com" target="_blank" rel="noopener">talibzhanovama@gmail.com</a><button class="btn" type="button" id="copyMail" aria-live="polite">Copy email</button><a class="btn" href="#p-resume">Resume</a><a class="btn" href="https://github.com/mokhinur-eng" target="_blank" rel="noopener">GitHub</a></div>
 </div></section>
 </main>
 
@@ -518,6 +518,11 @@ fetch('land-110m.json').then(r=>r.json()).then(w=>{
   if(!dl){fallback();return}
   try{const r=await fetch('Mokhinur_Talibzhanova_Resume.pdf');const data=new Uint8Array(await r.arrayBuffer());await dl.save({filename:'Mokhinur_Talibzhanova_Resume.pdf',data});}
   catch(e){if(e&&e.code==='declined')return;note.textContent='The download did not start here. The resume is shown above.';note.hidden=false;}});}
+
+/* copy email */
+{const b=document.getElementById('copyMail'),mail='talibzhanovama@gmail.com';
+ b.addEventListener('click',async()=>{let ok=false;try{await navigator.clipboard.writeText(mail);ok=true}catch(e){try{const t=document.createElement('textarea');t.value=mail;t.style.position='fixed';t.style.opacity='0';document.body.appendChild(t);t.select();ok=document.execCommand('copy');t.remove()}catch(e2){}}
+  b.textContent=ok?'Copied ✓':mail;setTimeout(()=>b.textContent='Copy email',2200)});}
 openFromHash();
 /* ---------- childcare ---------- */
 const bins=[10,13,16,19,25],bc=['--b0','--b1','--b2','--b3','--b4','--b5'];
