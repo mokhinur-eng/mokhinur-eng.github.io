@@ -1,0 +1,634 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Mokhinur Talibzhanova · Data analyst</title>
+<meta name="description" content="Mokhinur Talibzhanova: data analyst with a finance and audit background. M.S. Business Analytics, Boston University. Projects in public policy, optimization and machine learning.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mokhinur Talibzhanova · Data analyst">
+<meta property="og:description" content="Mokhinur Talibzhanova: data analyst with a finance and audit background. M.S. Business Analytics, Boston University. Projects in public policy, optimization and machine learning.">
+<meta property="og:image" content="https://mokhinur-eng.github.io/moki.jpg">
+<meta property="og:url" content="https://mokhinur-eng.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f4ea3'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-size='30' font-weight='700' fill='white' text-anchor='middle'%3EMT%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0d1422);--tint:light-dark(#f2f5fa,#131c2d);--card:light-dark(#ffffff,#172235);
+--ink:light-dark(#0f1b2d,#e8eef7);--soft:light-dark(#4b5668,#a5b1c4);--line:light-dark(#dde4ee,#26334a);
+--claret:light-dark(#1f4ea3,#7fa8ff);--teal:light-dark(#0a8fb0,#4cc6e0);--navy:#0f1b2d;
+--b0:light-dark(#e7eef8,#1b2840);--b1:light-dark(#bcd0ec,#22406e);--b2:light-dark(#86abdc,#2f5d9e);--b3:light-dark(#4f80c6,#4a80c8);--b4:light-dark(#2457a6,#78a7e6);--b5:light-dark(#0c2c66,#b8d2f8)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--claret)}
+h1,h2,h3{font-weight:800;line-height:1.1;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:24px}
+h3{font-size:19px;line-height:1.3}
+p{margin:0 0 12px;max-width:62ch}
+.band{padding-block:clamp(44px,6vw,88px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.tint{background:var(--tint)}
+.wrap{max-width:1120px;margin:0 auto}
+.soft{color:var(--soft)}
+.note{font-size:13.5px;color:var(--soft)}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:8px max(5vw,16px)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+header .wrap{display:flex;align-items:center;gap:20px}
+.brand{flex:none;font-weight:800;text-decoration:none;color:var(--ink)}
+nav{display:flex;gap:2px;overflow-x:auto;margin-left:auto}
+nav a{flex:none;text-decoration:none;color:var(--ink);padding:10px 12px;border-radius:6px;font-weight:600;font-size:14.5px}
+nav a:hover,nav a:focus-visible{background:var(--tint)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:8px;font:inherit;font-weight:700;text-decoration:none;border:2px solid var(--ink);color:var(--ink);background:transparent;cursor:pointer}
+.btn.pri{background:var(--claret);border-color:var(--claret);color:#fff}
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(28px,5vw,72px);align-items:center}
+.hero h1{font-size:clamp(40px,5.4vw,62px);margin-bottom:10px}
+.role{font-size:19px;font-weight:600;color:var(--claret);margin-bottom:20px}
+.pos{font-size:clamp(19px,2vw,22px);line-height:1.45;margin-bottom:28px;max-width:32ch}
+.photo{position:relative;margin:0}
+.photo img{display:block;width:100%;aspect-ratio:4/5;max-height:min(78vh,620px);object-fit:cover;object-position:35% 20%;border-radius:18px;box-shadow:0 30px 60px -30px rgba(15,27,45,.45)}
+.facts-x{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:clamp(36px,5vw,60px);border-top:1px solid var(--line);padding-top:24px}
+.facts b{display:block;font-size:clamp(26px,3vw,36px);font-weight:800;line-height:1.05;color:var(--claret)}
+.facts span{font-size:14.5px;color:var(--soft);display:block;margin-top:6px}
+/* about */
+.about{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:center}
+.about p{font-size:17.5px}
+#journey{width:100%;height:auto;display:block}
+#journey .land{fill:var(--b0);stroke:var(--line);stroke-width:.5}
+#journey .arc{fill:none;stroke:var(--claret);stroke-width:1.6;stroke-dasharray:1 6;stroke-linecap:round;opacity:.7}
+#journey text{font:700 14px Manrope,sans-serif;fill:var(--ink)}
+#journey text.s{font-weight:500;font-size:12.5px;fill:var(--soft)}
+/* education + experience */
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px)}
+.list{display:grid}
+.ent{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 16px;padding:18px 0;border-top:1px solid var(--line)}
+.ent:last-child{border-bottom:1px solid var(--line)}
+.ent h3{font-size:17.5px}
+.ent .when{font-size:14px;color:var(--soft);font-weight:600;white-space:nowrap}
+.ent.co{grid-template-columns:96px minmax(0,1fr) auto;column-gap:16px}
+.ent .lg{grid-row:1/span 3;width:96px;height:48px;border-radius:10px;background:#fff;border:1px solid var(--line);padding:9px 10px;display:grid;place-items:center;overflow:hidden}
+.ent .lg img{max-width:100%;max-height:100%;object-fit:contain;display:block}
+.ent .lg.fill{padding:6px 8px;background:#cd0223;border-color:#cd0223}
+.ent>span:not([class]){grid-column:1/-1}
+.ent .at{grid-column:1/-1;font-size:15px;color:var(--soft)}
+.ent .what{grid-column:1/-1;}
+.ent.co .at,.ent.co .what{grid-column:2/-1;}
+.ent .what{font-size:15px;margin-top:6px}
+.badge{display:inline-block;font-size:12.5px;font-weight:700;padding:2px 10px;border-radius:12px;background:var(--b0);color:var(--claret);margin-top:8px}
+/* skills */
+.sk{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:20px}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.tile h3{font-size:16px;margin-bottom:4px}
+.tile p{font-size:14px;color:var(--soft);margin-bottom:12px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{font-size:13px;font-weight:600;padding:4px 10px;border-radius:12px;background:var(--b0);color:var(--ink)}
+.langs{display:grid;gap:14px;margin-top:6px}
+.lang{display:grid;grid-template-columns:6em minmax(0,1fr) 3.8em;gap:12px;align-items:center;font-weight:600}
+.dots{display:flex;gap:5px}.dots i{flex:1;height:8px;border-radius:4px;background:var(--b0)}.dots i.f{background:var(--claret)}
+.lang span:last-child{font-size:13px;color:var(--soft);font-weight:500}
+/* project cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;display:flex;flex-direction:column;gap:10px;transition:transform .15s,box-shadow .15s}
+.card:hover{transform:translateY(-3px);box-shadow:0 18px 40px -24px rgba(15,27,45,.4)}
+@media (prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
+.card .kind{font-size:13px;font-weight:700;color:var(--teal)}
+.card h3{font-size:20px}
+.card p{font-size:15px;color:var(--soft);margin:0}
+.card .res{font-size:15px;font-weight:600;border-left:3px solid var(--claret);padding-left:12px;margin:4px 0 6px}
+.card .btn{margin-top:auto;align-self:flex-start;min-height:44px;font-size:15px}
+/* project dialog */
+dialog{width:min(1000px,calc(100vw - 24px));max-height:calc(100dvh - 24px);padding:0;border:0;border-radius:16px;background:var(--bg);color:var(--ink);box-shadow:0 40px 80px -20px rgba(0,0,0,.5)}
+dialog::backdrop{background:rgba(10,18,32,.6)}
+.dh{position:sticky;top:0;z-index:2;display:flex;align-items:center;gap:12px;justify-content:space-between;background:var(--bg);border-bottom:1px solid var(--line);padding:12px clamp(16px,3vw,32px)}
+.dh span{font-weight:700;font-size:14px;color:var(--soft)}
+.x{font:inherit;font-weight:700;min-height:44px;min-width:44px;padding:0 14px;border-radius:8px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.db{padding:clamp(20px,3vw,36px)}
+.db h2{font-size:clamp(26px,3vw,34px);margin-bottom:8px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:22px 0}
+.steps div{background:var(--tint);border-radius:12px;padding:16px}
+.steps b{display:block;font-size:13px;color:var(--teal);margin-bottom:4px}
+.steps p{font-size:15px;margin:0}
+.big{font-size:clamp(20px,2.2vw,24px);font-weight:700;line-height:1.35;border-left:4px solid var(--claret);padding-left:16px;margin:8px 0 22px;max-width:48ch}
+.meta{display:flex;flex-wrap:wrap;gap:8px 24px;font-size:14px;color:var(--soft);margin-top:20px}
+.links{display:flex;flex-wrap:wrap;gap:16px;font-weight:700;margin-top:16px}
+/* articles */
+.art{max-width:820px;margin:0 auto}
+.art .kick{font-size:13px;font-weight:700;color:var(--teal);margin-bottom:6px}
+.art h2{font-size:clamp(26px,3.2vw,36px);line-height:1.15;margin-bottom:10px}
+.art .dek{font-size:19px;color:var(--soft);line-height:1.5;margin-bottom:20px}
+.art h3{font-size:21px;margin:32px 0 10px}
+.art p{font-size:16.5px;line-height:1.7;max-width:68ch}
+.kn{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:16px;border-top:2px solid var(--ink);border-bottom:1px solid var(--line);padding:14px 0;margin:6px 0 8px}
+.kn b{display:block;font-size:26px;font-weight:800;color:var(--claret);line-height:1.1}
+.kn span{font-size:13.5px;color:var(--soft)}
+.fg{margin:22px 0 26px;padding:0}
+.fg .ft{font-weight:800;font-size:17px;line-height:1.35;margin-bottom:10px}
+.fg img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:10px;background:#fff}
+.fg .src{font-size:13px;color:var(--soft);margin-top:8px;line-height:1.5}
+.bars.cost .bar{grid-template-columns:12em minmax(0,1fr) 4.6em}
+.cardlinks{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:12px}
+.cardlinks a{display:block;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:16px;background:var(--card)}
+.cardlinks a:hover{border-color:var(--claret)}
+.cardlinks b{display:block;color:var(--claret)}.cardlinks span{font-size:14px;color:var(--soft)}
+.foot{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between;border-top:1px solid var(--line);margin-top:28px;padding-top:14px;font-size:14px;color:var(--soft)}
+.foot a{font-weight:700}
+/* dashboards */
+.dash{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(16px,3vw,28px)}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.fig-h{font-weight:800;font-size:clamp(17px,1.8vw,20px);line-height:1.3;margin-bottom:10px}
+.mapbox{position:relative}
+#map{width:100%;height:auto;display:block}
+#map path{stroke:var(--card);stroke-width:.25}
+#map .st{fill:none;stroke:var(--card);stroke-width:1}
+#map path.on{stroke:var(--ink);stroke-width:1.5}
+.tip{position:absolute;pointer-events:none;background:var(--navy);color:#fff;padding:8px 10px;border-radius:8px;font-size:13px;line-height:1.4;max-width:240px}
+.legend{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:13px;color:var(--soft);align-items:center}
+.legend i{display:inline-block;width:22px;height:12px;margin-right:4px;vertical-align:-1px;border-radius:2px}
+.seg{display:inline-flex;border:1.5px solid var(--line);border-radius:8px;overflow:hidden;background:var(--card)}
+.seg button{font:inherit;font-weight:700;font-size:14px;min-height:40px;padding:0 14px;border:0;background:transparent;color:var(--ink);cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--claret);color:#fff}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:10px}
+.bars{display:grid;gap:5px;font-size:14px}
+.bar{display:grid;grid-template-columns:7.5em minmax(0,1fr) 4.6em;gap:8px;align-items:center}
+.bar .t{height:16px;background:var(--b0);border-radius:4px;overflow:hidden}
+.bar .t i{display:block;height:100%;background:var(--claret);border-radius:4px}
+.bar .v{text-align:right;font-variant-numeric:tabular-nums}
+.bar.eq .n{font-weight:800}
+.bar.off .t i{background:var(--b2);opacity:.45}
+input[type=search],input[type=range]{width:100%}
+input[type=search]{font:inherit;font-size:16px;min-height:46px;padding:0 12px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+input[type=range]{accent-color:var(--claret);min-height:44px}
+.res2,#res{min-height:84px;font-size:15px;margin-top:10px}
+#res b{font-size:24px;display:block;color:var(--claret)}
+svg text{fill:var(--soft);font-size:12px;font-family:inherit}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:18px 0}
+.kpis div{border-top:2px solid var(--claret);padding-top:8px}
+.kpis b{display:block;font-size:24px;font-weight:800}
+.kpis span{font-size:13px;color:var(--soft)}
+.stations{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.stations button{font:inherit;font-size:13px;font-weight:700;min-height:38px;min-width:52px;border-radius:8px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.stations button[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:#fff}
+.stations button:disabled{opacity:.35;cursor:default}
+label{font-weight:700;font-size:14px}
+.ctl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px 16px;align-items:center}
+.ctl .seg{justify-self:start}
+.contact{background:var(--navy);color:#e8eef7}
+.contact .soft{color:#b9c4d6}
+.contact .btn{border-color:#e8eef7;color:#e8eef7}.contact .btn.pri{background:#e8eef7;color:var(--navy)}
+@media(max-width:600px){.brand{display:none}nav{margin-left:0}.ent{grid-template-columns:minmax(0,1fr)}.ent.co{grid-template-columns:72px minmax(0,1fr)}.ent .lg{width:72px;height:40px;padding:5px 6px}.ent .when{white-space:normal}.ent.co .when{grid-column:2}.tiles{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:900px){.hero,.about,.two,.sk,.dash{grid-template-columns:minmax(0,1fr)}.photo{max-width:440px}.photo img{max-height:520px}.facts-x{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:minmax(0,1fr)}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+#res .stations button{padding:0 12px;text-align:left}
+.rbtns{display:flex;gap:8px}.rdb{max-width:860px;margin:0 auto}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="#top">Moki Talibzhanova</a>
+<nav aria-label="Sections"><a href="#about">About</a><a href="#background">Background</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a><a href="#p-resume">Resume</a><a href="https://github.com/mokhinur-eng" target="_blank" rel="noopener">GitHub</a></nav></div></header>
+
+<main id="top">
+<section class="band"><div class="wrap">
+ <div class="hero">
+  <div>
+   <h1>Mokhinur Talibzhanova</h1>
+   <div class="role">Data analyst · M.S. Business Analytics, Boston University</div>
+   <p class="pos">With a background in finance and audit, I turn complex financial and public data into clear answers that people can act on.</p>
+   <div class="btns"><a class="btn pri" href="#projects">See my projects</a><a class="btn" href="#p-resume">Resume</a><a class="btn" href="https://github.com/mokhinur-eng" target="_blank" rel="noopener">GitHub</a></div>
+  </div>
+  <figure class="photo"><img src="moki.jpg" alt="Mokhinur Talibzhanova on the Boston University campus" width="880" height="1100"></figure>
+ </div>
+</div></section>
+
+<section class="band tint" id="about"><div class="wrap about">
+ <div>
+  <h2 style="margin-bottom:16px">From Almaty to Boston</h2>
+  <p>I'm a data analyst trained as an auditor. At KPMG I checked the financial statements of four companies against international standards (IFRS), and I still work that way: I question every number until it holds up.</p>
+  <p>At Boston University I added machine learning, optimization and AI workflows. At GitLab I built a model that ranked 1,027 data sources for migration. In my projects I have analyzed 139,549 Boston emergencies and the cost of childcare in every US county.</p>
+  <p>What I want to do next is development analytics: evidence that helps decide where public money goes, so it reaches the families and regions that need it most. Having grown up in Central Asia, I have seen how much those decisions matter. I can do this work in English, Russian, Kazakh, Uzbek or Uyghur.</p>
+ </div>
+ <figure style="margin:0"><svg id="journey" viewBox="0 0 760 400" role="img" aria-label="Map of Mokhinur's path: Almaty, then Penang, then Boston"></svg></figure>
+</div></section>
+
+<section class="band" id="background"><div class="wrap two">
+ <div><h2>Education</h2><div class="list">
+  <div class="ent"><h3>M.S. in Business Analytics</h3><span class="when">2026</span><span class="at">Boston University, Questrom School of Business</span><span><span class="badge">Bolashak Scholar · top 11%</span></span></div>
+  <div class="ent"><h3>B.S. in Finance</h3><span class="when">2025</span><span class="at">Kazakh-British Technical University, Almaty</span><span><span class="badge">Top-10 graduate · class of 2025</span></span></div>
+  <div class="ent"><h3>Exchange semester, Finance and Management</h3><span class="when">2024</span><span class="at">Universiti Sains Malaysia, Penang</span><span><span class="badge">Merit-based grant · top 0.1%: 1 of 4 chosen from 5,300+ undergraduates</span></span></div>
+ </div></div>
+ <div><h2>Experience</h2><div class="list">
+  <div class="ent co"><span class="lg"><img src="logo-gitlab.svg" alt="GitLab logo" width="111" height="24"></span><h3>Analytics Intern</h3><span class="when">2026</span><span class="at">GitLab</span><span class="what">Built a scoring model that prioritized 1,027 data sources for migration, and an AI workflow that automates the move.</span></div>
+  <div class="ent co"><span class="lg"><img src="logo-kpmg.png" alt="KPMG logo" width="80" height="34"></span><h3>Audit Associate</h3><span class="when">2024 – 2025</span><span class="at">KPMG Kazakhstan</span><span class="what">Audited 4+ companies in nine months against international reporting standards (IFRS).</span></div>
+  <div class="ent co"><span class="lg"><img src="logo-kpmg.png" alt="KPMG logo" width="80" height="34"></span><h3>Corporate Tax Intern (part-time)</h3><span class="when">2024 – 2025</span><span class="at">KPMG Kazakhstan</span><span class="what">Reviewed tax compliance for Kazakhstan's national railway company.</span></div>
+  <div class="ent co"><span class="lg"><img src="logo-choco.png" alt="Choco logo" width="76" height="35" style="transform:translateY(-12%)"></span><h3>Consulting Intern</h3><span class="when">2024</span><span class="at">CHOCO</span><span class="what">Analyzed 500+ customer surveys; management adopted the resulting growth plan.</span></div>
+ </div></div>
+</div></section>
+
+<section class="band tint" id="skills"><div class="wrap">
+ <h2>Skills and languages</h2>
+ <div class="sk">
+  <div class="tiles" id="tiles"></div>
+  <div class="tile"><h3>Languages</h3><p>I can work directly with people, documents and data across Central Asia.</p><div class="langs" id="langList"></div></div>
+ </div>
+</div></section>
+
+<section class="band" id="projects"><div class="wrap">
+ <h2 style="margin-bottom:8px">Projects</h2>
+ <p class="soft" style="margin-bottom:28px">Real questions, answered with data. Open any project to see how.</p>
+ <div class="cards" id="cards"></div>
+</div></section>
+
+<section class="band contact" id="contact"><div class="wrap">
+ <h2 style="margin-bottom:12px">Let's talk</h2>
+ <p class="soft" style="font-size:18px">I'm open to analyst roles in development, public policy and finance. If my work fits your team, I'd be glad to hear from you.</p>
+ <div class="btns" style="margin-top:22px"><a class="btn pri" href="mailto:mokhinur@bu.edu">mokhinur@bu.edu</a><a class="btn" href="#p-resume">Resume</a><a class="btn" href="https://github.com/mokhinur-eng" target="_blank" rel="noopener">GitHub</a></div>
+</div></section>
+</main>
+
+<!-- project detail views: articles -->
+<dialog id="p-resume" aria-labelledby="tres"><div class="dh"><span id="tres">Resume</span><span class="rbtns"><button class="x" type="button" id="dlRes">Download PDF</button><button class="x" data-close>Close</button></span></div><div class="db rdb">
+ <img src="resume.jpg" alt="Resume of Mokhinur Talibzhanova" width="1445" height="2210" style="display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:8px;background:#fff">
+ <p class="note" id="resNote" style="margin-top:10px" hidden></p>
+</div></dialog>
+<dialog id="p-childcare" aria-labelledby="t1"><div class="dh"><span>Machine learning · Public policy · 2026</span><button class="x" data-close>Close</button></div><div class="db art">
+ <p class="kick">Childcare affordability in the United States</p>
+ <h2 id="t1">Infant care costs more than the affordability benchmark in almost every US county</h2>
+ <p class="dek">A county-by-county look at 2,885 local childcare markets finds a near-universal affordability gap and two distinct price tiers.</p>
+ <div class="kn"><div><b>99.9%</b><span>of counties above the 7% benchmark</span></div><div><b>15.9%</b><span>of income for a typical family</span></div><div><b>$198 vs $120</b><span>weekly infant care, high- vs lower-cost tier</span></div></div>
+
+ <h3>Why this question</h3>
+ <p>When childcare costs more than a parent earns from working, the parent, usually the mother, often leaves the labour force. The US Department of Health and Human Services treats childcare as affordable when it takes no more than 7% of household income. The question here is how far real prices sit from that line, and whether US counties fall into distinct price groups that one national policy would treat unfairly.</p>
+
+ <h3>Data and approach</h3>
+ <p>The analysis uses the National Database of Childcare Prices (US Department of Labor), which reports median weekly prices for center-based and home-based care by child age, with county income and labour-market data. After cleaning, 23,342 county-years from 2008 to 2018 remain. Eight price measures were standardised and compressed with principal component analysis (the first component alone explains 88% of their variation), then grouped with K-Means clustering. The grouping was checked with silhouette scores, a gap statistic and repeated bootstrap resamples, which reproduced the same groups almost exactly (adjusted Rand index 0.99).</p>
+
+ <h3>What the data shows</h3>
+ <figure class="fg"><figcaption class="ft">Half of all counties ask families for 13% to 18% of income; only 4 of 2,885 are under the 7% line</figcaption>
+  <svg id="hist" style="width:100%;height:250px;display:block"></svg>
+  <p class="src">Number of counties by infant-care cost as % of median household income, latest year per county (mostly 2018). Source: National Database of Childcare Prices; author's analysis.</p></figure>
+
+ <figure class="fg"><figcaption class="ft" id="mapHead"></figcaption>
+  <div class="row"><div class="legend" id="legend"></div><div class="seg" role="group" aria-label="Map layer"><button id="lyB" aria-pressed="true">Cost burden</button><button id="lyC" aria-pressed="false">Price tier</button></div></div>
+  <div class="mapbox"><svg id="map" viewBox="0 0 975 610" role="img" aria-label="US county map of infant childcare cost as a share of household income"><text x="487" y="300" text-anchor="middle">Loading map…</text></svg><div class="tip" id="tip" hidden></div></div>
+  <p class="src">Hover a county for its numbers. Switch to "Price tier" to see the two groups found by clustering. Grey: no price data.</p></figure>
+
+ <figure class="fg"><figcaption class="ft">Richer counties pay more, but not enough more: the high-cost tier still spends 18.1% of income against 14.8%</figcaption>
+  <svg id="scat" style="width:100%;height:300px;display:block"></svg>
+  <p class="src">Each dot is a county: yearly infant-care price against median household income. Dashed line marks 7% of income.</p></figure>
+
+ <figure class="fg"><figcaption class="ft">The typical weekly price of infant care rose 27% in ten years</figcaption>
+  <svg id="trend" style="width:100%;height:220px;display:block"></svg>
+  <p class="src">US county median weekly price, nominal dollars, 2008–2018.</p></figure>
+
+ <h3>What it means</h3>
+ <p>Childcare is unaffordable by the federal standard almost everywhere, not only in expensive cities. Because counties split into two stable price tiers, a single national subsidy cap would be generous in the interior and too small on the coasts. Setting support by price tier rather than by state would target money where the gap is widest.</p>
+
+ <h3>Explore the data</h3>
+ <div class="dash">
+  <div class="panel"><div class="row"><b>States by typical burden</b><div class="seg" role="group" aria-label="Ranking"><button id="rkT" aria-pressed="true">Highest</button><button id="rkB" aria-pressed="false">Lowest</button></div></div><div class="bars" id="stateBars"></div></div>
+  <div class="panel"><label for="q">Look up a county</label><input type="search" id="q" placeholder="e.g. Suffolk County, MA" list="cl" autocomplete="off"><datalist id="cl"></datalist>
+   <div id="res"><span class="note">Type a county to see its price, income and burden.</span></div></div>
+ </div>
+
+ <h3>Limitations</h3>
+ <p>Prices are market medians before subsidies, so they overstate what some families actually pay. Income is in 2018 dollars, so burden is shown for the latest year only. The clusters describe price patterns; they do not prove that prices cause lower employment.</p>
+ <div class="foot"><span>Team of four, Boston University; the final clustering analysis is individual work. Tools: Python, PCA, K-Means, GeoPandas.</span><a href="https://github.com/mokhinur-eng/BA820-Project-Proposal-Mapping-the-Economic-Burden-of-Childcare-Across-US-Counties/tree/Mokhinur-Talibzhanova" target="_blank" rel="noopener">Code on GitHub →</a></div>
+</div></dialog>
+
+<dialog id="p-ems" aria-labelledby="t2"><div class="dh"><span>Optimization · Public services · 2026</span><button class="x" data-close>Close</button></div><div class="db art">
+ <p class="kick">Emergency medical services in Boston</p>
+ <h2 id="t2">Eight well-placed stations can reach every Boston emergency within eight minutes</h2>
+ <p class="dek">An optimization model tested every possible network of Boston's ambulance stations against 139,549 real emergencies from 2024.</p>
+ <div class="kn"><div><b>8 of 17</b><span>stations give 100% coverage at 8 minutes</span></div><div><b>9.8%</b><span>of emergencies unreachable at 6 minutes</span></div><div><b>$6.7M</b><span>estimated yearly saving, same coverage</span></div></div>
+
+ <h3>Why this question</h3>
+ <p>Survival in cardiac arrest and major trauma falls with every minute before help arrives, and every staffed station costs millions of dollars a year. A city therefore has to decide two things together: how fast it promises to respond, and how many stations it pays for to keep that promise.</p>
+
+ <h3>Data and approach</h3>
+ <p>Inputs are Boston EMS's 17 stations and their ambulance units, 2024 clinical incidents for 12 neighbourhoods from the Boston EMS Vital Statistics report, estimated drive times from each station to each neighbourhood, and an annual cost per station allocated from the FY26 EMS budget. Two classic location models were built: a Maximum Covering Location model (reach as many incidents as possible with at most 10 stations) and a Set Covering model (the fewest stations that reach everyone), each at 6, 8 and 10-minute standards. Results from Excel Solver were confirmed by checking all 262,144 possible station combinations.</p>
+
+ <h3>What the data shows</h3>
+ <figure class="fg"><figcaption class="ft">Three neighbourhoods generate 62% of all emergencies</figcaption>
+  <div class="bars" id="demandBars"></div>
+  <p class="src">2024 clinical incidents by neighbourhood. Bold: equity-priority neighbourhoods. Source: Boston EMS 2024 Vital Statistics.</p></figure>
+
+ <figure class="fg"><figcaption class="ft">Four stations already reach 86% of emergencies at 8 minutes; the last four cover the remaining 14%</figcaption>
+  <svg id="curve" style="width:100%;height:240px;display:block"></svg>
+  <p class="src">Best possible share of incidents reached for each number of stations, by response standard. At 6 minutes, East Boston and Roslindale cannot be reached by any station, so coverage stops at 90.2%.</p></figure>
+
+ <figure class="fg"><figcaption class="ft">The cheapest full-coverage network costs less than half of staffing all 17 stations</figcaption>
+  <div class="bars cost" id="costBars"></div>
+  <p class="src">Estimated annual station cost, 8-minute standard. Costs allocate the FY26 EMS budget by ambulance units per station.</p></figure>
+
+ <h3>Try the model</h3>
+ <div class="panel">
+  <div class="ctl">
+   <label>Response time</label><div class="seg" role="group" aria-label="Response time" id="stdSeg"></div>
+   <label for="p">Stations allowed: <span id="pv">10</span></label><input type="range" id="p" min="1" max="10" value="10">
+  </div>
+  <div class="kpis"><div><b id="kCov">–</b><span>emergencies reached</span></div><div><b id="kInc">–</b><span>of 139,549</span></div><div><b id="kSt">–</b><span>stations used</span></div><div><b id="kCost">–</b><span>est. cost per year</span></div></div>
+  <div><b>Neighbourhoods reached</b> <span class="note">· bold = priority neighbourhood</span><div class="bars" id="zoneBars" style="margin-top:8px"></div></div>
+  <b style="display:block;margin-top:14px">Stations used</b> <span class="note" id="mode"></span><div class="stations" id="stBtns"></div>
+ </div>
+
+ <h3>What it means</h3>
+ <p>The 8-minute standard is the strongest promise Boston can keep for every neighbourhood with its current stations, and it protects the three equity-priority neighbourhoods. A 6-minute promise would need new stations in East Boston and Roslindale. A 10-minute standard needs only four stations, but it lowers the service level for every resident.</p>
+
+ <h3>Limitations</h3>
+ <p>Drive times are static estimates without live traffic. Demand is grouped into 12 neighbourhoods, which can hide gaps inside them. The model assumes an ambulance is always free; a next step would account for busy units with an expected-coverage model or a simulation.</p>
+ <div class="foot"><span>Team project, Boston University. Tools: integer programming, Excel Solver, sensitivity analysis.</span></div>
+</div></dialog>
+
+<dialog id="p-iowa" aria-labelledby="t3"><div class="dh"><span>Machine learning · Forecasting · 2025</span><button class="x" data-close>Close</button></div><div class="db art">
+ <p class="kick">Retail demand forecasting</p>
+ <h2 id="t3">Last month's sales and the holiday season predict a store's next month best</h2>
+ <p class="dek">Seven forecasting models were compared on Iowa's public liquor sales records to help stores order the right amount of stock.</p>
+ <div class="kn"><div><b>7</b><span>models compared</span></div><div><b>24,991</b><span>transactions in the modelling sample</span></div><div><b>100</b><span>bootstrap tests of the winner</span></div></div>
+
+ <h3>Why this question</h3>
+ <p>Iowa sells spirits through a state-run wholesale system and publishes every retail purchase. Stores that under-order lose sales; stores that over-order tie up cash. A reliable one-month-ahead forecast helps both the stores and the state's distribution planning.</p>
+
+ <h3>Data and approach</h3>
+ <p>Transactions were cleaned (returns removed, store coordinates extracted) and summed to store-month totals. Features include last month's sales, the month of the year, and a custom feature that measures how close each store is to regional clusters of stores. Seven models were trained in one pipeline: Lasso, Ridge, support vector regression, random forest, bagging, and XGBoost tuned two ways. The best model was checked with 100 bootstrap resamples and paired t-tests against the linear baseline.</p>
+
+ <h3>What the data shows</h3>
+ <figure class="fg"><figcaption class="ft">Sales grow over time with sharp seasonal peaks, which simple linear models miss</figcaption>
+  <img src="fig-iowa_04.jpg" alt="Line chart of monthly liquor sales in the Iowa sample, 2015 to 2025" loading="lazy">
+  <p class="src">Monthly sales in the modelling sample. Figure from the project notebook.</p></figure>
+ <figure class="fg"><figcaption class="ft">A few categories carry most revenue: whiskies and vodkas lead</figcaption>
+  <img src="fig-iowa_06.jpg" alt="Bar chart of the ten liquor categories with the highest sales" loading="lazy">
+  <p class="src">Total sales by category in the sample. Figure from the project notebook.</p></figure>
+ <figure class="fg"><figcaption class="ft">Seven of the ten largest stores belong to one grocery chain</figcaption>
+  <img src="fig-iowa_05.jpg" alt="Bar chart of the ten stores with the highest sales" loading="lazy">
+  <p class="src">Total sales by store in the sample. Figure from the project notebook.</p></figure>
+
+ <h3>Result</h3>
+ <p>XGBoost tuned with Bayesian optimisation had the lowest error, and its errors varied less across bootstrap resamples than the Lasso baseline's. Forward feature selection ranked last month's sales and store location as the strongest predictors. Residual plots showed similar accuracy for small independent shops and large chains.</p>
+
+ <h3>Limitations</h3>
+ <p>The model forecasts total store revenue, not individual products, and it does not yet use holidays, local events or weather. Those are the natural next additions.</p>
+ <div class="foot"><span>Team of four, Boston University. Tools: Python, scikit-learn, XGBoost, scikit-optimize.</span></div>
+</div></dialog>
+
+<dialog id="p-bikes" aria-labelledby="t4"><div class="dh"><span>Dashboards · Transport · 2025</span><button class="x" data-close>Close</button></div><div class="db art">
+ <p class="kick">Bike-share demand in Boston</p>
+ <h2 id="t4">Weather reshapes when and where Boston rides, and rebalancing should follow it</h2>
+ <p class="dek">Nine months of Bluebikes trips joined with daily weather, turned into interactive dashboards for an operations team.</p>
+ <div class="kn"><div><b>9 months</b><span>of 2025 trip records</span></div><div><b>2 + 2</b><span>Tableau dashboards and data stories</span></div></div>
+
+ <h3>Why this question</h3>
+ <p>Bike-share works only if bikes are where riders want them. Heat, rain and the day of the week change demand by station and hour, and trucks that move bikes around the city need to act before stations run empty or full.</p>
+
+ <h3>Data and approach</h3>
+ <p>Trip records, station data and daily weather were modelled as a relational database (entity-relationship design), joined by date and station, and analysed with SQL and Python. Demand was forecast with weather as an input, and the results were published as Tableau dashboards.</p>
+
+ <h3>Explore the dashboards</h3>
+ <div class="cardlinks">
+  <a href="https://public.tableau.com/views/BA775-TeamA06-Dashboard/Dashboard-HowtheCityRides" target="_blank" rel="noopener"><b>How the city rides</b><span>Trips by hour, weekday and station</span></a>
+  <a href="https://public.tableau.com/views/BA775-TeamA06-Dashboard/Dashboard-WhenWeatherRulestheRide" target="_blank" rel="noopener"><b>When weather rules the ride</b><span>Demand under heat, cold and rain</span></a>
+  <a href="https://public.tableau.com/views/BA775-TeamA06-Dashboard/HowtheCityRidesStory" target="_blank" rel="noopener"><b>Story: how the city rides</b><span>Guided walkthrough</span></a>
+  <a href="https://public.tableau.com/views/BA775-TeamA06-Dashboard/WhenWeatherRulestheRide" target="_blank" rel="noopener"><b>Story: when weather rules the ride</b><span>Guided walkthrough</span></a>
+ </div>
+
+ <h3>Limitations</h3>
+ <p>The data covers January to September only, so winter-to-summer comparisons rely on part of a year.</p>
+ <div class="foot"><span>Team of five, Boston University. Tools: SQL, data modelling, Python, Tableau.</span><a href="https://github.com/mokhinur-eng/A06-Project-Bluebikes-Boston-Jan-Sep-2025-Weather-Aware-Demand-Forecasting-and-Rebalancing" target="_blank" rel="noopener">Code on GitHub →</a></div>
+</div></dialog>
+
+<dialog id="p-nyc" aria-labelledby="t5"><div class="dh"><span>Data analysis · Public safety · 2025</span><button class="x" data-close>Close</button></div><div class="db art">
+ <p class="kick">Crime and emergency response in New York City</p>
+ <h2 id="t5">The Bronx faces both the heaviest violent-crime load and the slowest ambulance response</h2>
+ <p class="dek">Four official city datasets, combined to see where crime and emergency service strain overlap.</p>
+ <div class="kn"><div><b>4</b><span>NYPD and NYC Open Data sources</span></div><div><b>15</b><span>questions answered with data</span></div><div><b>−57%</b><span>Brooklyn shootings, 2020 to 2024 (approx.)</span></div></div>
+
+ <h3>Why this question</h3>
+ <p>Police and paramedics are planned separately, but the same neighbourhoods often need both. Seeing crime and emergency response side by side shows where staff and prevention programmes would do the most good.</p>
+
+ <h3>Data and approach</h3>
+ <p>The analysis joins NYPD shooting incidents (2006–2024), year-to-date arrests, emergency response incidents and 911 end-to-end call data. Borough names and dates were standardised across sources, records without locations removed, and a response-duration measure built for every incident.</p>
+
+ <h3>What the data shows</h3>
+ <figure class="fg"><figcaption class="ft">Shootings spiked in 2020 and have fallen since, most sharply in Brooklyn</figcaption>
+  <img src="fig-nyc_04.jpg" alt="Line chart of annual shooting incidents by borough, 2006 to 2024" loading="lazy">
+  <p class="src">Annual shooting incidents by borough. Source: NYPD Shooting Incident Data. Figure from the project notebook.</p></figure>
+ <figure class="fg"><figcaption class="ft">Shootings concentrate in the south and central Bronx and central Brooklyn</figcaption>
+  <img src="fig-nyc_03.jpg" alt="Map of New York City with shooting incidents plotted by borough" loading="lazy">
+  <p class="src">Location of shooting incidents. Figure from the project notebook.</p></figure>
+ <figure class="fg"><figcaption class="ft">EMS response in the Bronx is the slowest and the least predictable</figcaption>
+  <img src="fig-nyc_12.jpg" alt="Box plot of EMS response times by borough" loading="lazy">
+  <p class="src">EMS response time in seconds by borough. Source: NYC Emergency Response Incidents. Figure from the project notebook.</p></figure>
+ <figure class="fg"><figcaption class="ft">Emergencies peak late morning and mid-afternoon, and fall overnight</figcaption>
+  <img src="fig-nyc_14.jpg" alt="Radial chart of emergency incident volume by hour of day" loading="lazy" style="max-width:420px">
+  <p class="src">Emergency incidents by hour of day. Figure from the project notebook.</p></figure>
+
+ <h3>What it means</h3>
+ <p>Ambulance staffing should shift toward daytime peaks and toward the Bronx. Retail theft is concentrated in Manhattan, while assault drives the Bronx's workload, so one citywide strategy would fit neither borough well.</p>
+
+ <h3>Limitations</h3>
+ <p>Counts are not adjusted for population, and arrests measure enforcement rather than all crime. Some values were read from charts; the next step is per-capita rates and formal statistical tests.</p>
+ <div class="foot"><span>Team of five, Boston University. Tools: Python, pandas, Seaborn, geospatial analysis.</span><a href="https://github.com/mokhinur-eng/B05-Crime-and-Emergency-Response-Analysis-" target="_blank" rel="noopener">Code on GitHub →</a></div>
+</div></dialog>
+
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=d3.format(',');
+const css=v=>getComputedStyle(document.documentElement).getPropertyValue(v);
+
+/* skills + languages */
+const S=[['Data analysis and machine learning','Finding patterns and making predictions',['Python','R','SQL','scikit-learn','XGBoost','PyTorch']],
+['Data engineering','Building reliable data pipelines',['BigQuery','Databricks','Snowflake','dbt','Git','Docker']],
+['Dashboards and AI','Making results easy to explore',['Tableau','Power BI','Excel','LangChain','RAG','AI agents']],
+['Finance','Reading and checking the numbers',['IFRS reporting','Audit','DCF valuation','Bloomberg','WRDS']]];
+$('#tiles').innerHTML=S.map(([h,d,l])=>`<div class="tile"><h3>${h}</h3><p>${d}</p><div class="tags">${l.map(x=>`<span>${x}</span>`).join('')}</div></div>`).join('');
+const L=[['English',5],['Russian',5],['Kazakh',5],['Uzbek',5],['Uyghur',5],['Turkish',2],['French',2]];
+$('#langList').innerHTML=L.map(([n,v])=>`<div class="lang"><span>${n}</span><span class="dots">${[1,2,3,4,5].map(i=>`<i class="${i<=v?'f':''}"></i>`).join('')}</span><span>${v==5?'Fluent':'Basic'}</span></div>`).join('');
+
+/* project cards */
+const C=[['p-childcare','Machine learning · Public policy','How affordable is childcare in America?','Childcare prices set against family income in every US county, then grouped with machine learning.','Infant care is unaffordable in 99.9% of US counties.',1],
+['p-ems','Optimization · Public services','Where should Boston keep its ambulances?','139,549 real emergencies tested against every possible network of 17 stations.','8 of 17 stations can reach every emergency in 8 minutes.',1],
+['p-iowa','Machine learning · Forecasting','Can a store predict next month\'s sales?','Seven forecasting models compared on Iowa\'s public sales records.','The best model clearly beat standard forecasting methods.',0],
+['p-bikes','Dashboards · Transport','How does weather change bike-share demand?','Nine months of Boston bike trips joined with daily weather.','Interactive Tableau views of how the city rides.',0],
+['p-nyc','Data analysis · Public safety','Where do crime and slow ambulances overlap?','Four official New York City datasets combined to answer 15 questions.','The Bronx: most assaults and the slowest ambulance response.',0],
+];
+$('#cards').innerHTML=C.map(([id,k,t,d,r,dash])=>`<article class="card"><div class="kind">${k}</div><h3>${t}</h3><div class="res">${r}</div><p>${d}</p><a class="btn ${dash?'pri':''}" href="#${id}">${dash?'Read the study · interactive':'Read the study'} →</a></article>`).join('');
+
+/* dialogs with linkable hash */
+const openFromHash=()=>{const id=location.hash.slice(1);const d=id&&id.startsWith('p-')&&document.getElementById(id);
+ document.querySelectorAll('dialog[open]').forEach(x=>{if(x!==d)x.close()});
+ if(d&&d.tagName=='DIALOG'&&!d.open){d.showModal();d.scrollTop=0;window.dispatchEvent(new Event('resize'))}};
+document.querySelectorAll('dialog').forEach(d=>{
+ d.addEventListener('close',()=>{if(location.hash=='#'+d.id){try{history.replaceState(null,'',location.pathname+location.search+(d.id=='p-resume'?'':'#projects'))}catch(e){}}});
+ d.addEventListener('click',e=>{if(e.target===d||e.target.closest('[data-close]'))d.close()});});
+window.addEventListener('hashchange',openFromHash);
+
+/* journey map */
+fetch('land-110m.json').then(r=>r.json()).then(w=>{
+ const svg=d3.select('#journey'),land=topojson.feature(w,w.objects.land);
+ const pr=d3.geoNaturalEarth1().rotate([-15,0]).fitExtent([[10,10],[750,390]],{type:'MultiPoint',coordinates:[[-95,-10],[125,-10],[-95,62],[125,62]]}),gp=d3.geoPath(pr);
+ svg.append('path').attr('class','land').attr('d',gp(land));
+ const P=[['Almaty','Finance degree · KPMG',76.9,43.24,10,-30,'start'],['Penang','Exchange semester',100.3,5.36,-10,24,'end'],['Boston','Master\'s degree · GitLab',-71.06,42.36,10,-30,'start']];
+ for(let i=0;i<2;i++){const [x1,y1]=pr([P[i][2],P[i][3]]),[x2,y2]=pr([P[i+1][2],P[i+1][3]]),mx=(x1+x2)/2,my=Math.min(y1,y2)-Math.hypot(x2-x1,y2-y1)*.16;svg.append('path').attr('class','arc').attr('d',`M${x1},${y1}Q${mx},${my} ${x2},${y2}`)}
+ P.forEach(([n,s,x,y,dx,dy,an])=>{const [px,py]=pr([x,y]);const g=svg.append('g').attr('transform',`translate(${px},${py})`);
+  g.append('circle').attr('r',7).attr('fill','var(--claret)').attr('stroke','var(--tint)').attr('stroke-width',3);
+  g.append('text').attr('x',dx).attr('y',dy).attr('text-anchor',an).text(n);
+  g.append('text').attr('class','s').attr('x',dx).attr('y',dy+16).attr('text-anchor',an).text(s);});
+}).catch(()=>{});
+
+
+/* resume download */
+{const b=document.getElementById('dlRes'),note=document.getElementById('resNote');
+ const fallback=()=>{const a=document.createElement('a');a.href='Mokhinur_Talibzhanova_Resume.pdf';a.target='_blank';a.rel='noopener';a.download='Mokhinur_Talibzhanova_Resume.pdf';document.body.appendChild(a);a.click();a.remove();};
+ let dl=null;const ready=window.claude&&window.claude.use?window.claude.use('downloads').then(d=>dl=d).catch(()=>{}):Promise.resolve();
+ b.addEventListener('click',async()=>{note.hidden=true;
+  if(!dl){fallback();return}
+  try{const r=await fetch('Mokhinur_Talibzhanova_Resume.pdf');const data=new Uint8Array(await r.arrayBuffer());await dl.save({filename:'Mokhinur_Talibzhanova_Resume.pdf',data});}
+  catch(e){if(e&&e.code==='declined')return;note.textContent='The download did not start here. The resume is shown above.';note.hidden=false;}});}
+openFromHash();
+/* ---------- childcare ---------- */
+const bins=[10,13,16,19,25],bc=['--b0','--b1','--b2','--b3','--b4','--b5'];
+const bl=['under 10%','10–13','13–16','16–19','19–25','25% +'];
+let layer='B',CC,paths;
+const col=d=>{ if(!d) return css('--line'); if(layer=='C') return d[5]?css('--claret'):css('--teal'); let i=bins.findIndex(b=>d[4]<b); return css(bc[i<0?5:i]); };
+function legend(){ $('#legend').innerHTML= layer=='B'? bl.map((t,i)=>`<span><i style="background:var(${bc[i]})"></i>${t}</span>`).join('')
+ : `<span><i style="background:var(--claret)"></i>High-cost cluster</span><span><i style="background:var(--teal)"></i>Lower-cost cluster</span>`;
+ $('#mapHead').textContent= layer=='B'?'The heaviest burdens sit on the coasts, in Colorado mountain counties and in large cities':'Clustering splits counties into two price tiers: coasts and metros against the interior'; }
+function paint(){ if(paths) paths.attr('fill',d=>col(CC.counties[d.id])); legend(); }
+['B','C'].forEach(k=>$('#ly'+k).onclick=()=>{layer=k;$('#lyB').ariaPressed=k=='B';$('#lyC').ariaPressed=k=='C';paint()});
+legend();
+
+Promise.all([fetch('childcare.json').then(r=>r.json()),fetch('counties-10m.json').then(r=>r.json())]).then(([cc,us])=>{
+ CC=cc;
+ const svg=d3.select('#map');svg.selectAll('*').remove();
+ const geo=topojson.feature(us,us.objects.counties);
+ const pr=d3.geoAlbersUsa().fitSize([975,610],geo),gp=d3.geoPath(pr);
+ const tip=$('#tip'),box=$('.mapbox');
+ paths=svg.append('g').selectAll('path').data(geo.features.filter(f=>gp(f))).join('path').attr('d',gp)
+  .on('pointermove',(e,f)=>{const d=cc.counties[f.id];this_on(e.currentTarget);
+    tip.innerHTML=d?`<b>${esc(d[0])}, ${esc(d[1])}</b><br>Infant care: $${fmt(d[2])}/yr<br>Median income: $${fmt(d[3])}<br>Burden: <b>${d[4]}%</b> of income`:`${esc(f.properties.name)}: no price data`;
+    tip.hidden=false;const r=box.getBoundingClientRect();let x=e.clientX-r.left+12,y=e.clientY-r.top+12;if(x>r.width-200)x-=220;tip.style.left=x+'px';tip.style.top=y+'px'})
+  .on('pointerleave',e=>{tip.hidden=true;e.currentTarget.classList.remove('on')});
+ svg.append('path').attr('class','st').attr('d',gp(topojson.mesh(us,us.objects.states,(a,b)=>a!==b)));
+ paint();
+ // state bars
+ let top=true;
+ const drawS=()=>{const s=[...cc.states].sort((a,b)=>top?b.median_burden-a.median_burden:a.median_burden-b.median_burden).slice(0,12),mx=d3.max(cc.states,d=>d.median_burden);
+  $('#stateBars').innerHTML=s.map(d=>`<div class="bar"><span class="n">${esc(d.state_name)}</span><span class="t"><i style="width:${d.median_burden/mx*100}%"></i></span><span class="v">${d.median_burden.toFixed(1)}%</span></div>`).join('');};
+ $('#rkT').onclick=()=>{top=true;$('#rkT').ariaPressed=true;$('#rkB').ariaPressed=false;drawS()};
+ $('#rkB').onclick=()=>{top=false;$('#rkB').ariaPressed=true;$('#rkT').ariaPressed=false;drawS()};
+ drawS();
+ // trend
+ const tsvg=d3.select('#trend'),T=cc.trend;
+ const drawT=()=>{const w=tsvg.node().clientWidth;if(!w)return;const h=220,m={l:40,r:70,t:10,b:24};tsvg.selectAll('*').remove();
+  const x=d3.scaleLinear([2008,2018],[m.l,w-m.r]),y=d3.scaleLinear([80,165],[h-m.b,m.t]);
+  tsvg.append('g').attr('transform',`translate(0,${h-m.b})`).call(d3.axisBottom(x).ticks(5).tickFormat(d3.format('d')).tickSizeOuter(0)).call(g=>g.select('.domain').remove());
+  tsvg.append('g').attr('transform',`translate(${m.l},0)`).call(d3.axisLeft(y).ticks(4).tickFormat(d=>'$'+d)).call(g=>g.select('.domain').remove());
+  [['infant','Infant, center','--claret'],['preschool','Preschool','--teal'],['fcc','Infant, family care','--soft']].forEach(([k,n,c])=>{
+   tsvg.append('path').datum(T).attr('fill','none').attr('stroke',`var(${c})`).attr('stroke-width',2.5).attr('d',d3.line(d=>x(d.study_year),d=>y(d[k])));
+   const L=T[T.length-1];tsvg.append('text').attr('x',x(2018)+6).attr('y',y(L[k])+(k=='fcc'?10:k=='preschool'?2:0)).style('fill',`var(${c})`).style('font-weight',600).text('$'+Math.round(L[k])+' '+n.split(',')[0]);});};
+ drawT();new ResizeObserver(drawT).observe(tsvg.node());
+ // lookup
+ const ids=Object.keys(cc.counties),lab=id=>cc.counties[id][0]+', '+cc.counties[id][1],byLab=new Map(ids.map(i=>[lab(i),i]));
+ $('#cl').innerHTML=ids.map(i=>`<option value="${esc(lab(i))}">`).join('');
+ const norm=s=>s.toLowerCase().replace(/[.,]/g,' ').replace(/\b(county|parish|borough|census area|city and)\b/g,' ').replace(/\s+/g,' ').trim();
+ const find=v=>{const q=norm(v);if(q.length<2)return[];const ex=ids.filter(i=>norm(lab(i))==q);if(ex.length)return ex;return ids.filter(i=>norm(lab(i)).includes(q)).sort((a,b)=>norm(lab(a)).indexOf(q)-norm(lab(b)).indexOf(q)||lab(a).localeCompare(lab(b))).slice(0,8)};
+ const q=$('#q');
+ const look=()=>{const v=q.value;const id=byLab.get(v);if(id)return show(id);if(!v.trim()){$('#res').innerHTML='<span class="note">Type a county to see its price, income and burden.</span>';paths.classed('on',false);return}const m=find(v);
+  if(m.length==1)return show(m[0]);
+  $('#res').innerHTML=m.length?'<span class="note">Choose a county:</span><div class="stations">'+m.map(i=>`<button type="button" data-id="${i}">${esc(lab(i))}</button>`).join('')+'</div>':'<span class="note">No county matches yet. Try a name such as Kings County, NY.</span>'};
+ q.addEventListener('input',look);
+ q.addEventListener('keydown',e=>{if(e.key=='Enter'){e.preventDefault();const m=find(q.value);if(m.length){q.value=lab(m[0]);show(m[0])}}});
+ $('#res').addEventListener('click',e=>{const b=e.target.closest('button[data-id]');if(!b)return;q.value=lab(b.dataset.id);show(b.dataset.id)});
+ function show(id){const d=cc.counties[id];
+  const rank=ids.filter(i=>cc.counties[i][4]>d[4]).length+1;
+  $('#res').innerHTML=`<b>${d[4]}% of income</b>${esc(d[0])}, ${esc(d[1])} (${d[6]}): infant care $${fmt(d[2])} a year against a median household income of $${fmt(d[3])}. Ranks ${fmt(rank)} of ${fmt(ids.length)} counties; ${d[5]?'high':'lower'}-cost cluster.`;
+  paths.classed('on',f=>f.id==id)}
+ drawHist(cc);drawScatter(cc);
+}).catch(()=>{d3.select('#map text').text('Map data could not load.')});
+function this_on(el){paths.classed('on',false);el.classList.add('on')}
+
+
+/* article charts */
+function drawHist(cc){const svg=d3.select('#hist'),vals=Object.values(cc.counties).map(d=>d[4]);
+ const draw=()=>{const w=svg.node().clientWidth;if(!w)return;const h=250,m={l:44,r:12,t:16,b:30};svg.selectAll('*').remove();
+  const x=d3.scaleLinear([0,40],[m.l,w-m.r]),bins=d3.bin().domain([0,40]).thresholds(40)(vals.map(v=>Math.min(v,39.99)));
+  const y=d3.scaleLinear().domain([0,d3.max(bins,b=>b.length)]).nice().range([h-m.b,m.t]);
+  svg.append('g').attr('transform',`translate(0,${h-m.b})`).call(d3.axisBottom(x).ticks(8).tickFormat(d=>d+'%').tickSizeOuter(0));
+  svg.append('g').attr('transform',`translate(${m.l},0)`).call(d3.axisLeft(y).ticks(4)).call(g=>g.select('.domain').remove());
+  svg.append('g').selectAll('rect').data(bins).join('rect').attr('x',b=>x(b.x0)+1).attr('width',b=>Math.max(0,x(b.x1)-x(b.x0)-1)).attr('y',b=>y(b.length)).attr('height',b=>y(0)-y(b.length)).attr('fill',b=>b.x0>=13&&b.x0<18?'var(--claret)':'var(--b2)').attr('rx',2);
+  svg.append('line').attr('x1',x(7)).attr('x2',x(7)).attr('y1',m.t).attr('y2',h-m.b).attr('stroke','var(--ink)').attr('stroke-dasharray','4 4');
+  svg.append('text').attr('x',x(7)+6).attr('y',m.t+10).style('fill','var(--ink)').style('font-weight',700).text('7% affordability benchmark');
+  svg.append('text').attr('x',w-m.r).attr('y',h-2).attr('text-anchor','end').text('% of household income (counties above 40% shown at 40%)');};
+ draw();new ResizeObserver(draw).observe(svg.node());}
+function drawScatter(cc){const svg=d3.select('#scat'),D=Object.values(cc.counties);
+ const draw=()=>{const w=svg.node().clientWidth;if(!w)return;const h=300,m={l:52,r:14,t:12,b:34};svg.selectAll('*').remove();
+  const x=d3.scaleLinear([20000,140000],[m.l,w-m.r]),y=d3.scaleLinear([0,25000],[h-m.b,m.t]);
+  svg.append('g').attr('transform',`translate(0,${h-m.b})`).call(d3.axisBottom(x).ticks(6).tickFormat(d=>'$'+d/1000+'k').tickSizeOuter(0));
+  svg.append('g').attr('transform',`translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickFormat(d=>'$'+d/1000+'k')).call(g=>g.select('.domain').remove());
+  svg.append('line').attr('x1',x(20000)).attr('y1',y(1400)).attr('x2',x(140000)).attr('y2',y(9800)).attr('stroke','var(--ink)').attr('stroke-dasharray','4 4');
+  svg.append('text').attr('x',x(118000)).attr('y',y(9800)+16).style('fill','var(--ink)').style('font-weight',700).text('7% of income');
+  svg.append('g').selectAll('circle').data(D.filter(d=>d[3]<=140000&&d[2]<=25000)).join('circle').attr('cx',d=>x(d[3])).attr('cy',d=>y(d[2])).attr('r',2.2).attr('fill',d=>d[5]?'var(--claret)':'var(--teal)').attr('opacity',.55);
+  svg.append('text').attr('x',w-m.r).attr('y',h-2).attr('text-anchor','end').text('median household income');
+  const lg=svg.append('g').attr('transform',`translate(${m.l+10},${m.t+8})`);
+  [['High-cost tier','--claret'],['Lower-cost tier','--teal']].forEach(([t,c],i)=>{lg.append('circle').attr('cx',4).attr('cy',i*18).attr('r',5).attr('fill',`var(${c})`);lg.append('text').attr('x',14).attr('y',i*18+4).style('fill','var(--ink)').text(t)});};
+ draw();new ResizeObserver(draw).observe(svg.node());}
+{const Dm=[['Boston Central',34051,0],['Dorchester',29602,1],['Roxbury',23227,1],['East Boston',9750,0],['Allston/Brighton',7274,0],['Jamaica Plain',7233,0],['South Boston',7115,0],['Mattapan',5828,1],['Hyde Park',5462,0],['Roslindale',3882,0],['West Roxbury',3865,0],['Charlestown',2260,0]];
+ document.querySelector('#demandBars').innerHTML=Dm.map(([n,v,e],i)=>`<div class="bar ${e?'eq':''}"><span class="n">${n}</span><span class="t"><i style="width:${v/34051*100}%;${i>2?'background:var(--b2)':''}"></i></span><span class="v">${(v/1000).toFixed(1)}k</span></div>`).join('');
+ const Cb=[['All 17 stations',86.8],['First Solver solution (8)',43.4],['Cheapest full coverage (8)',36.7]];
+ document.querySelector('#costBars').innerHTML=Cb.map(([n,v],i)=>`<div class="bar"><span class="n">${n}</span><span class="t"><i style="width:${v/86.8*100}%;${i<2?'background:var(--b2)':''}"></i></span><span class="v">$${v}M</span></div>`).join('');}
+/* ---------- EMS optimizer ---------- */
+const E={"stations":[["S01","Station 1","109 Purchase St.","Downtown",6677366,"A1; P1"],["S02","Station 2","364 Warren St.","Roxbury",6677366,"A2; P2"],["S03","Station 3","1165 Blue Hill Ave.","Dorchester",3338683,"A3"],["S04","Station 4","25 Harvard St.","Roxbury/Dorchester",6677366,"A4; A8"],["S05","Station 5","201 Rivermoor St.","West Roxbury",3338683,"A5"],["S06","Station 6","101 West Broadway","South Boston",3338683,"A6"],["S07","Station 7","200 Prescott St.","East Boston",6677366,"A7; A27"],["S08","Candidate S08","","",null,""],["S09","Candidate S09","","",null,""],["S10","Station 10","69 Theodore Glynn Way","South End",3338683,"A10"],["S11","Station 11","50 Gibson St.","Dorchester",3338683,"A11"],["S12","Station 12","249 River St.","Mattapan",10016049,"A12; A19; A20"],["S13","Station 13","3347 Washington St.","Jamaica Plain",3338683,"A13"],["S14","Station 14","33 McDonald Ave.","Allston/Brighton",6677366,"A14; A9"],["S15","Station 15","512 Main St.","Charlestown",3338683,"A15"],["S16","Station 16","330 Brookline Ave.","Fenway/Kenmore",6677366,"A16; P16"],["S17","Station 17","1153 Centre St.","Jamaica Plain",6677366,"A17; P5"],["S18","Station 18","58 Dana Ave.","Hyde Park",3338683,"A18"]],"zones":["Allston/Brighton","Boston Central","Charlestown","East Boston","South Boston","Roxbury","Dorchester","Roslindale","Jamaica Plain","West Roxbury","Hyde Park","Mattapan"],"demand":[7274,34051,2260,9750,7115,23227,29602,3882,7233,3865,5462,5828],"cov":{"6":[[0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0],[1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0],[0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0],[0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1],[0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0]],"8":[[0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0],[1,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0],[1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0],[0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0],[1,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0],[0,1,0,1,0,0,0,0,0,1,1,0,1,0,0,0,0,0],[0,1,1,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0],[0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0],[0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1],[0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0]],"10":[[0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0],[1,0,0,0,0,1,0,0,0,1,0,0,0,0,1,0,0,0],[1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0],[1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0],[1,1,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0],[0,1,0,1,0,1,0,0,0,1,1,0,1,0,0,1,0,0],[0,1,1,1,0,0,0,0,0,1,1,0,1,0,0,0,0,0],[0,0,1,0,0,0,0,0,0,0,0,1,1,0,0,0,1,1],[0,1,1,1,0,0,0,0,0,0,0,0,1,0,0,1,1,0],[0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,1],[0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1],[0,0,1,1,0,0,0,0,0,0,1,1,0,0,0,0,0,1]]},"equity":[0,0,0,0,0,1,1,0,0,0,0,1]};
+const N=E.stations.length,Z=E.zones.length,TOT=d3.sum(E.demand);
+const masks={};[6,8,10].forEach(t=>masks[t]=E.cov[t].map(r=>r.reduce((m,v,j)=>v?m|(1<<j):m,0)));
+const usable=E.stations.map((s,j)=>[6,8,10].some(t=>masks[t].some(m=>m&(1<<j)))&&s[4]);
+const pc=n=>{let c=0;while(n){n&=n-1;c++}return c};
+const costOf=s=>E.stations.reduce((a,st,j)=>s&(1<<j)?a+(st[4]||0):a,0);
+const covOf=(t,s)=>masks[t].reduce((a,m,i)=>m&s?a+E.demand[i]:a,0);
+const best={};
+[6,8,10].forEach(t=>{const b=Array(11).fill(null);
+ for(let s=1;s<(1<<N);s++){let ok=true;for(let j=0;j<N;j++)if(s&(1<<j)&&!usable[j]){ok=false;break}if(!ok)continue;
+  const k=pc(s);if(k>10)continue;const c=covOf(t,s),co=costOf(s);
+  for(let p=k;p<=10;p++){const B=b[p];if(!B||c>B.c||(c==B.c&&(k<B.k||(k==B.k&&co<B.co))))b[p]={s,c,k,co}}}
+ best[t]=b;});
+let std=8,sel=best[8][10].s,custom=false;
+$('#stdSeg').innerHTML=[6,8,10].map(t=>`<button data-t="${t}" aria-pressed="${t==std}">${t} min</button>`).join('');
+$('#stdSeg').onclick=e=>{const b=e.target.closest('button');if(!b)return;std=+b.dataset.t;[...$('#stdSeg').children].forEach(x=>x.ariaPressed=x==b);custom=false;opt()};
+$('#p').oninput=()=>{$('#pv').textContent=$('#p').value;custom=false;opt()};
+function opt(){sel=best[std][+$('#p').value].s;render()}
+$('#stBtns').innerHTML=E.stations.map((s,j)=>`<button data-j="${j}" title="${esc(s[1]+(s[2]?' · '+s[2]:'')+(s[3]?' · '+s[3]:''))}" ${usable[j]?'':'disabled'}>${s[0]}</button>`).join('');
+$('#stBtns').onclick=e=>{const b=e.target.closest('button');if(!b||b.disabled)return;sel^=1<<b.dataset.j;custom=true;render()};
+function render(){
+ const c=covOf(std,sel),k=pc(sel),co=costOf(sel);
+ $('#kCov').textContent=(c/TOT*100).toFixed(1)+'%';$('#kInc').textContent=fmt(c);$('#kSt').textContent=k;$('#kCost').textContent='$'+(co/1e6).toFixed(1)+'M';
+ $('#mode').textContent=custom?'Your custom network · click stations to toggle':'Optimal for this standard and budget · click stations to customize';
+ [...$('#stBtns').children].forEach((b,j)=>b.ariaPressed=!!(sel&(1<<j)));
+ const mx=d3.max(E.demand);
+ $('#zoneBars').innerHTML=E.zones.map((z,i)=>{const on=!!(masks[std][i]&sel);return `<div class="bar ${on?'':'off'} ${E.equity[i]?'eq':''}"><span class="n">${z}</span><span class="t"><i style="width:${E.demand[i]/mx*100}%"></i></span><span class="v">${on?'✓':'—'} ${(E.demand[i]/1000).toFixed(1)}k</span></div>`}).join('');
+ drawC();
+}
+const csvg=d3.select('#curve');
+function drawC(){const w=csvg.node().clientWidth;if(!w)return;const h=230,m={l:44,r:56,t:10,b:28};csvg.selectAll('*').remove();
+ const x=d3.scaleLinear([1,10],[m.l,w-m.r]),y=d3.scaleLinear([30,100],[h-m.b,m.t]);
+ csvg.append('g').attr('transform',`translate(0,${h-m.b})`).call(d3.axisBottom(x).ticks(10).tickSizeOuter(0)).call(g=>g.select('.domain').remove());
+ csvg.append('g').attr('transform',`translate(${m.l},0)`).call(d3.axisLeft(y).ticks(4).tickFormat(d=>d+'%')).call(g=>g.select('.domain').remove());
+ csvg.append('text').attr('x',w-m.r).attr('y',h-2).attr('text-anchor','end').text('stations');
+ [[6,'--soft'],[8,'--claret'],[10,'--teal']].forEach(([t,c])=>{const pts=d3.range(1,11).map(p=>[p,best[t][p].c/TOT*100]);
+  csvg.append('path').datum(pts).attr('fill','none').attr('stroke',`var(${c})`).attr('stroke-width',t==std?3.5:1.8).attr('d',d3.line(d=>x(d[0]),d=>y(d[1])));
+  csvg.append('text').attr('x',w-m.r+6).attr('y',y(pts[9][1])+(t==6?4:t==8?12:-2)).style('fill',`var(${c})`).style('font-weight',600).text(t+' min');});
+ const k=pc(sel);if(k>=1&&k<=10)csvg.append('circle').attr('cx',x(k)).attr('cy',y(covOf(std,sel)/TOT*100)).attr('r',6).attr('fill','var(--ink)');}
+new ResizeObserver(drawC).observe(csvg.node());
+render();
+}
+
+</script>
+</body>
+</html>
